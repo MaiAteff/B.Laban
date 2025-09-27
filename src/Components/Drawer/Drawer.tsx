@@ -122,7 +122,7 @@ const Navbar: React.FC = () => {
         <ul className="menu bg-base-200 min-h-full w-80 p-4">
           <li><NavLink to="/">{t("home")}</NavLink></li>
           <li><NavLink to="/about">{t("about")}</NavLink></li>
-          <li><NavLink to="/products">{t("menu")}</NavLink></li>
+          <li><NavLink to="/menu">{t("menu")}</NavLink></li>
           <li><NavLink to="/contact">{t("contact")}</NavLink></li>
         </ul>
       </div>
